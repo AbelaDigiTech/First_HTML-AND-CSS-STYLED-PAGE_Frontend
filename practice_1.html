@@ -1,0 +1,224 @@
+<!-- I am learning about the html and css code to replicate
+ the home page of the site:  
+(https://foundation-template.webflow.io/) using pure HTML and CSS:
+
+The features included in the replication include:
+•	The navigation bar
+•	The hero section (large heading + image + short paragraph + button)
+•	The next black section with text
+•	A simple footer
+
+Below is a fully runnable and beautifully structured version using 
+Flexbox and a little Grid for clean layout.
+
+What This Code Covers:
+
+- Navbar with three centered links and a “Hire us →” CTA
+- Hero section: large heading, elegant image, text + link
+- Black section (contrast section) with bold white text
+- Footer area
+- Responsive (works beautifully on tablets and mobile)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foundation — Home</title>
+  <style>
+    /* ===== GENERAL RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fff;
+      color: #000;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 4px;
+      display: block;
+    }
+
+    /* ===== NAVBAR ===== */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background-color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-left {
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    .nav-center {
+      display: flex;
+      gap: 30px;
+      font-size: 15px;
+    }
+
+    .nav-right a {
+      font-weight: 600;
+      border-bottom: 1px solid #000;
+      padding-bottom: 2px;
+    }
+
+    /* ===== HERO SECTION ===== */
+    .hero {
+      padding: 80px 60px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      font-weight: 600;
+      margin-bottom: 40px;
+    }
+
+    .hero img {
+      margin-bottom: 30px;
+    }
+
+    .hero p {
+      color: #333;
+      margin-bottom: 20px;
+      max-width: 600px;
+    }
+
+    .hero a {
+      font-weight: 600;
+      border-bottom: 1px solid #000;
+      padding-bottom: 2px;
+      transition: all 0.3s ease;
+    }
+
+    .hero a:hover {
+      color: #0078D7;
+      border-color: #0078D7;
+    }
+
+    /* ===== SECOND SECTION (BLACK BACKGROUND) ===== */
+    .black-section {
+      background-color: #000;
+      color: #fff;
+      padding: 100px 60px;
+      text-align: left;
+    }
+
+    .black-section h2 {
+      max-width: 700px;
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .black-section a {
+      display: inline-block;
+      margin-top: 20px;
+      color: #fff;
+      font-weight: 600;
+      border-bottom: 1px solid #fff;
+      padding-bottom: 2px;
+      transition: 0.3s;
+    }
+
+    .black-section a:hover {
+      color: #00bfff;
+      border-color: #00bfff;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background-color: #f5f5f5;
+      padding: 30px 60px;
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* ===== RESPONSIVE DESIGN ===== */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+
+      .hero {
+        padding: 60px 20px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .black-section {
+        padding: 60px 20px;
+      }
+
+      .black-section h2 {
+        font-size: 26px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav>
+    <div class="nav-left">Foundation</div>
+    <div class="nav-center">
+      <a href="#">Work</a>
+      <a href="#">Services</a>
+      <a href="#">About</a>
+    </div>
+    <div class="nav-right">
+      <a href="#">Hire us →</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <h1>A design studio focused on<br> pushing brands forward</h1>
+
+    <img src="./images/image1.jpg" alt="Office workspace">
+
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur eu mi at sem bibendum tristique. Duis suscipit,
+      erat vitae auctor tincidunt.
+    </p>
+    <a href="#">Start a project →</a>
+  </section>
+
+  <!-- ===== BLACK SECTION ===== -->
+  <section class="black-section">
+    <h2>We work directly with founders & visionaries.</h2>
+    <a href="#">See our work →</a>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    © 2025 Foundation. Designed for learning & practice.
+  </footer>
+
+</body>
+</html>

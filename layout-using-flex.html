@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Clients</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===== Global Styles ===== */
+    body {
+      margin: 0;
+      background-color: #000;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .clients-section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .clients-section h2 {
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 50px;
+    }
+
+    /* ===== Flexbox Layout ===== */
+    .clients-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 60px 100px; /* row and column gaps */
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    /* ===== Client Logo Boxes ===== */
+    .client-logo {
+      width: 140px;
+      height: 70px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #111;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .client-logo img {
+      max-width: 100%;
+      max-height: 50px;
+      filter: grayscale(100%) brightness(90%);
+      transition: filter 0.3s ease;
+    }
+
+    .client-logo:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+    }
+
+    .client-logo:hover img {
+      filter: grayscale(0%) brightness(100%);
+    }
+
+    /* ===== Responsive Adjustments ===== */
+    @media (max-width: 900px) {
+      .clients-container {
+        gap: 40px 60px;
+      }
+      .client-logo {
+        width: 120px;
+        height: 60px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .clients-container {
+        gap: 30px 40px;
+      }
+      .client-logo {
+        width: 100px;
+        height: 55px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .clients-container {
+        flex-direction: column;
+        gap: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="clients-section">
+    <h2>Some of Our Clients</h2>
+
+    <div class="clients-container">
+      <div class="client-logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Webflow_logo_2023.svg" alt="Webflow">
+      </div>
+      <div class="client-logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Reign_logo.svg" alt="Reign">
+      </div>
+      <div class="client-logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Upwork_Logo.svg" alt="Upstack">
+      </div>
+      <div class="client-logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Restock_Logo.svg" alt="Restok">
+      </div>
+      <div class="client-logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/FieldTest_logo.svg" alt="FieldTest">
+      </div>
+      <div class="client-logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Bettr_logo.svg" alt="Bettr">
+      </div>
+      <div class="client-logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Freespin_logo.svg" alt="Freespin">
+      </div>
+      <div class="client-logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Dualsport_logo.svg" alt="Dualsport">
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
